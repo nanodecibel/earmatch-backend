@@ -1,0 +1,17 @@
+{
+  "name": "ndb-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend IA local para recomendación de audífonos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "ndb",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
